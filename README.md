@@ -1,9 +1,9 @@
-<div align="center">
-  <img src="assets/profile-banner.jpg" width="100%" alt="Sakshi Jagtap Banner">
-</div>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sakshijagtap205-cmyk/sakshijagtap205-cmyk/main/assets/profile-banner.jpg" width="100%" alt="Sakshi Jagtap Banner">
+</div>
 <br>
- <div align="center">
+
 
 # ✨ SAKSHI JAGTAP
 
