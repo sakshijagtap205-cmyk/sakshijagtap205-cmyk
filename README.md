@@ -1,103 +1,82 @@
-# Hi 👋, I'm Sakshi Jagtap!
+ <div align="center">
 
-### 💻 Computer Science Engineering Student | Aspiring Software Developer | AI/ML & Data Analytics Enthusiast
+# ✨ SAKSHI JAGTAP
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sakshi+Jagtap;Computer+Science+Engineering+Student;AI%2FML+Enthusiast;Aspiring+Data+Analyst;Always+Learning+and+Building!" />
-</p>
+### `Python Developer | AI & Machine Learning | Data Analytics`
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=D86A9B&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Building+Projects+with+Python;Exploring+AI+%26+Data+Analytics" />
 
-I'm passionate about building practical technology solutions, exploring Artificial Intelligence, and developing my skills in Software Development and Data Analytics.
-
-- 🔭 Working on AI/ML and software development projects
-- 🌱 Learning Power BI, SQL, Python, Machine Learning and Data Analytics
-- 💡 Interested in AI, Deep Learning, Backend Development and Problem Solving
-- 🤝 Open to collaborating on innovative projects
-- 🎯 Goal: To build impactful solutions and grow as a technology professional.
+</div>
 
 ---
 
-## 🚀 My Projects
+## 🌸 About Me
 
-### 1. DeepShield AI – Real-Time AI-Powered Deepfake Detection
-- AI-based deepfake detection project.
-- Research focus: CNN and Transfer Learning.
+- 🎓 Passionate about Technology and Software Development.
+- 💻 Interested in Python, AI, Machine Learning and Data Analytics.
+- 🚀 Building practical projects and continuously learning.
+- 🌱 Exploring new technologies and improving my development skills.
 
-### 2. CVFS – Customized Virtual File System
-- Customized Virtual File System project.
+## 🛠️ Tech Stack
 
-### 3. File Packer & Unpacker with Encryption
-- File packing and unpacking project with encryption.
+**Languages**
 
----
+![Python](https://img.shields.io/badge/Python-3B1738?style=for-the-badge&logo=python&logoColor=F4C4D9)
+![C](https://img.shields.io/badge/C-3B1738?style=for-the-badge&logo=c&logoColor=F4C4D9)
+![C++](https://img.shields.io/badge/C++-3B1738?style=for-the-badge&logo=cplusplus&logoColor=F4C4D9)
+![Java](https://img.shields.io/badge/Java-3B1738?style=for-the-badge&logo=openjdk&logoColor=F4C4D9)
+![JavaScript](https://img.shields.io/badge/JavaScript-3B1738?style=for-the-badge&logo=javascript&logoColor=F4C4D9)
 
-## 💻 Technical Skills
+**Web Technologies**
 
-**Programming Languages**
+![HTML5](https://img.shields.io/badge/HTML5-792B58?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-792B58?style=for-the-badge&logo=css3&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+**Data & Tools**
 
-**Data Analytics**
+![SQL](https://img.shields.io/badge/SQL-792B58?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-792B58?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-792B58?style=for-the-badge&logo=powerbi&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-170B18?style=for-the-badge&logo=github&logoColor=white)
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+## 🚀 Featured Projects
 
-**AI / Machine Learning**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![CNN](https://img.shields.io/badge/CNN-Deep_Learning-blue?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-
-**Database & Tools**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
+| Project | Description |
+|---|---|
+| 🛡️ DeepShield AI | Real-Time AI-Powered Deepfake Detection using CNN and Transfer Learning |
+| 💾 CVFS | Customized Virtual File System |
+| 🔐 File Packer & Unpacker | File packing and unpacking with encryption |
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=sakshijagtap205-cmyk&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakshijagtap205-cmyk&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
----
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sakshijagtap205-cmyk&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
-</p>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=sakshijagtap205-cmyk&show_icons=true&theme=radical&bg_color=170B18&title_color=D86A9B&icon_color=F4C4D9&text_color=F4C4D9" />
 
----
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakshijagtap205-cmyk&layout=compact&theme=radical&bg_color=170B18&title_color=D86A9B&text_color=F4C4D9" />
 
-## 👀 Profile Visitors
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sakshijagtap205-cmyk&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-</p>
+## 🐍 Contribution Snake
+
+![Snake animation](https://raw.githubusercontent.com/sakshijagtap205-cmyk/sakshijagtap205-cmyk/output/github-contribution-grid-snake-dark.svg)
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sakshi-jagtap/)
+<div align="center">
 
-[![Email](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail)](mailto:sakshijagtap205@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-792B58?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshi-jagtap/)
+[![Email](https://img.shields.io/badge/Email-792B58?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sakshijagtap205@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-792B58?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sakshi-jagtap.my.canva.site/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=firefox)](https://sakshi-jagtap.my.canva.site/)
-
----
-
-### ✨ "Learning, Building, and Growing Every Day!"
-Thanks for visiting my profile! 😊
+</div>
 
 ---
 
-## 🐍 My GitHub Contributions
+<div align="center">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sakshijagtap205-cmyk/sakshijagtap205-cmyk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
-</p>
+### 💗 Thanks for visiting my profile!
+
+![Profile Views](https://komarev.com/ghpvc/?username=sakshijagtap205-cmyk&color=D86A9B&style=for-the-badge)
+
+</div>
