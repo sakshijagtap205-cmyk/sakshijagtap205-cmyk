@@ -3,13 +3,9 @@
   <img src="assets/profile-banner.jpg.jpg" width="100%" alt="Sakshi Jagtap GitHub Banner">
 </div>
 <br>
-
-
 <div align="center">
-  <img src="assets/neon-maroon-glow.gif" width="100%" alt="Neon Pink Animated Lights">
+  <img src="assets/neon-maroon-glow.gif" width="100%" alt="Animated Neon Lights">
 </div>
-<br>
-
 
 
 # ✨ SAKSHI JAGTAP
