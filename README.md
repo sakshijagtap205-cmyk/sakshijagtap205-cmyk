@@ -81,6 +81,12 @@ I'm passionate about building practical technology solutions, exploring Artifici
 ---
 
 ### ✨ "Learning, Building, and Growing Every Day!"
-
-There was an error committing your changes: sakshijagtap205-cmyk has committed since you started editing. See what changed
 Thanks for visiting my profile! 😊
+
+---
+
+## 🐍 My GitHub Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sakshijagtap205-cmyk/sakshijagtap205-cmyk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+</p>
