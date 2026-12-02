@@ -1,8 +1,9 @@
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sakshijagtap205-cmyk/sakshijagtap205-cmyk/main/assets/profile-banner.jpg" width="100%" alt="Sakshi Jagtap Banner">
+  <img src="assets/profile-banner.jpg.jpg" width="100%" alt="Sakshi Jagtap GitHub Banner">
 </div>
 <br>
+
 
 
 # ✨ SAKSHI JAGTAP
