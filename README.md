@@ -5,6 +5,12 @@
 <br>
 
 
+<div align="center">
+  <img src="assets/neon-maroon-glow.gif" width="100%" alt="Neon Pink Animated Lights">
+</div>
+<br>
+
+
 
 # ✨ SAKSHI JAGTAP
 
