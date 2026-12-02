@@ -2,6 +2,11 @@
 
 ### 💻 Computer Science Engineering Student | Aspiring Software Developer | AI/ML & Data Analytics Enthusiast
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sakshi+Jagtap;Computer+Science+Engineering+Student;AI%2FML+Enthusiast;Aspiring+Data+Analyst;Always+Learning+and+Building!" />
+</p>
+
+
 I'm passionate about building practical technology solutions, exploring Artificial Intelligence, and developing my skills in Software Development and Data Analytics.
 
 - 🔭 Working on AI/ML and software development projects
