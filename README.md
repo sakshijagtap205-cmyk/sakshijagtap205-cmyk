@@ -22,6 +22,17 @@
 
 ---
 
+<div align="center">
+  <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
+</div>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2500&pause=800&color=FF69B4&center=true&vCenter=true&width=700&lines=Hey+There!+Welcome+to+My+Profile+%E2%9C%A8;I'm+Sakshi+Jagtap+%F0%9F%92%97;Dream+%E2%80%A2+Code+%E2%80%A2+Create+%E2%80%A2+Repeat" />
+
+</div>
+
+
 ## 🌸 About Me
 
 - 🎓 Passionate about Technology and Software Development.
@@ -153,5 +164,17 @@
 ### 💗 Thanks for visiting my profile!
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sakshijagtap205-cmyk&color=D86A9B&style=for-the-badge)
+
+</div>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=D86A9B&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%97;Let's+connect+and+build+something+amazing!+%E2%9C%A8" />
+
+<br>
+
+<img src="assets/neon-maroon-glow.gif" width="100%" alt="Neon Footer Animation">
+
+### 💗 Keep Learning • Keep Building • Keep Growing
 
 </div>
