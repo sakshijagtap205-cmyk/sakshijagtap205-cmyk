@@ -67,8 +67,19 @@ I'm passionate about building practical technology solutions, exploring Artifici
 <img src="https://github-readme-stats.vercel.app/api?username=sakshijagtap205-cmyk&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakshijagtap205-cmyk&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
+---
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sakshijagtap205-cmyk&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+</p>
 
 ---
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sakshijagtap205-cmyk&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ## 🌐 Connect With Me
 
