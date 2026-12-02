@@ -6,6 +6,11 @@
 <div align="center">
   <img src="assets/neon-maroon-glow.gif" width="100%" alt="Animated Neon Lights">
 </div>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=32&duration=2500&pause=800&color=FF4FA3&center=true&vCenter=true&width=800&lines=SAKSHI+JAGTAP;AI+%7C+DATA+ANALYTICS+%7C+DEVELOPER;DREAM+%E2%80%A2+CODE+%E2%80%A2+CREATE" />
+
+</div>
 
 
 # ✨ SAKSHI JAGTAP
@@ -27,6 +32,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2500&pause=800&color=FF69B4&center=true&vCenter=true&width=700&lines=Hey+There!+Welcome+to+My+Profile+%E2%9C%A8;I'm+Sakshi+Jagtap+%F0%9F%92%97;Dream+%E2%80%A2+Code+%E2%80%A2+Create+%E2%80%A2+Repeat" />
 
 </div>
+<div align="center">
+  <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
+</div>
 
 
 ## 🌸 About Me
@@ -35,6 +43,10 @@
 - 💻 Interested in Python, AI, Machine Learning and Data Analytics.
 - 🚀 Building practical projects and continuously learning.
 - 🌱 Exploring new technologies and improving my development skills.
+
+ <div align="center">
+  <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
+</div>
 
 ## 🛠️ Tech Stack
 
@@ -80,32 +92,39 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-792B58?style=for-the-badge&logo=powerbi&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-170B18?style=for-the-badge&logo=github&logoColor=white)
 
+<div align="center">
+  <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
+</div>
+
 ## 🚀 Featured Projects
 
 
-<h2 align="center">🚀 Featured Projects</h2>
+<div align="center">
 
 <table>
 <tr>
-<td width="50%" align="center">
-<h3>🛡️ DeepShield AI</h3>
-<p>Real-Time AI-Powered Deepfake Detection</p>
-<p><b>CNN | Transfer Learning</b></p>
+<td align="center" width="33%">
+
+### 💻 File Packer
+**Encryption Project**
+
 </td>
-<td width="50%" align="center">
-<h3>💾 CVFS</h3>
-<p>Customized Virtual File System</p>
-<p><b>System Programming</b></p>
+<td align="center" width="33%">
+
+### ⚙️ CVFS
+**Customized Virtual File System**
+
 </td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<h3>🔐 File Packer & Unpacker</h3>
-<p>File Packer and Unpacker with Encryption</p>
+<td align="center" width="33%">
+
+### 🤖 DeepShield AI
+**Deepfake Detection**
+
 </td>
 </tr>
 </table>
 
+</div>
 
 ## 📊 GitHub Statistics
 
@@ -127,7 +146,11 @@
   />
 </div>
 
-<h2 align="center">🏆 GitHub Achievements</h2>
+<h2 align="center">
+  <div align="center">
+  <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
+</div>
+  ## 🏆 GitHub Achievements</h2>
 
 <p align="center">
   <img
@@ -138,11 +161,16 @@
 </p>
 
 
-
+<div align="center">
+  <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
+</div>
 ## 🐍 Contribution Snake
 
 ![Snake animation](https://raw.githubusercontent.com/sakshijagtap205-cmyk/sakshijagtap205-cmyk/output/github-contribution-grid-snake-dark.svg)
 
+<div align="center">
+  <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
+</div>
 ## 🌐 Connect With Me
 
 <div align="center">
