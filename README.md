@@ -24,13 +24,35 @@
 
 ## 🛠️ Tech Stack
 
-**Languages**
 
-![Python](https://img.shields.io/badge/Python-3B1738?style=for-the-badge&logo=python&logoColor=F4C4D9)
-![C](https://img.shields.io/badge/C-3B1738?style=for-the-badge&logo=c&logoColor=F4C4D9)
-![C++](https://img.shields.io/badge/C++-3B1738?style=for-the-badge&logo=cplusplus&logoColor=F4C4D9)
-![Java](https://img.shields.io/badge/Java-3B1738?style=for-the-badge&logo=openjdk&logoColor=F4C4D9)
-![JavaScript](https://img.shields.io/badge/JavaScript-3B1738?style=for-the-badge&logo=javascript&logoColor=F4C4D9)
+<h2 align="center">💻 Technical Skills</h2>
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js" />
+</p>
+
+<h3 align="center">Web Development</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
+<h3 align="center">Database & Analytics</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Excel-Intermediate-3B1738?style=for-the-badge&logo=microsoftexcel" />
+<img src="https://img.shields.io/badge/Power%20BI-Learning-792B58?style=for-the-badge&logo=powerbi" />
+<img src="https://img.shields.io/badge/Tableau-Beginner-792B58?style=for-the-badge&logo=tableau" />
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
 
 **Web Technologies**
 
@@ -46,11 +68,30 @@
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 🛡️ DeepShield AI | Real-Time AI-Powered Deepfake Detection using CNN and Transfer Learning |
-| 💾 CVFS | Customized Virtual File System |
-| 🔐 File Packer & Unpacker | File packing and unpacking with encryption |
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%" align="center">
+<h3>🛡️ DeepShield AI</h3>
+<p>Real-Time AI-Powered Deepfake Detection</p>
+<p><b>CNN | Transfer Learning</b></p>
+</td>
+<td width="50%" align="center">
+<h3>💾 CVFS</h3>
+<p>Customized Virtual File System</p>
+<p><b>System Programming</b></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<h3>🔐 File Packer & Unpacker</h3>
+<p>File Packer and Unpacker with Encryption</p>
+</td>
+</tr>
+</table>
+
 
 ## 📊 GitHub Statistics
 
@@ -61,6 +102,28 @@
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakshijagtap205-cmyk&layout=compact&theme=radical&bg_color=170B18&title_color=D86A9B&text_color=F4C4D9" />
 
 </div>
+
+<h2 align="center">📈 GitHub Contribution Activity</h2>
+
+<div align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=sakshijagtap205-cmyk&bg_color=170B18&color=D86A9B&line=D86A9B&point=F4C4D9&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
+</div>
+
+<h2 align="center">🏆 GitHub Achievements</h2>
+
+<p align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=sakshijagtap205-cmyk&theme=darkhub&no-frame=true&row=1&column=6"
+    width="100%"
+    alt="GitHub Trophies"
+  />
+</p>
+
+
 
 ## 🐍 Contribution Snake
 
