@@ -130,7 +130,7 @@
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=sakshijagtap205-cmyk&show_icons=true&theme=radical&bg_color=170B18&title_color=D86A9B&icon_color=F4C4D9&text_color=F4C4D9" />
+<img height="160" src="https://github-stats-extended.vercel.app/api?username=sakshijagtap205-cmyk&show_icons=true&theme=radical&bg_color=170B18&title_color=D86A9B&icon_color=F4C4D9&text_color=F4C4D9" />
 
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakshijagtap205-cmyk&layout=compact&theme=radical&bg_color=170B18&title_color=D86A9B&text_color=F4C4D9" />
 
@@ -140,7 +140,7 @@
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=sakshijagtap205-cmyk&bg_color=170B18&color=D86A9B&line=D86A9B&point=F4C4D9&area=true&hide_border=true"
+    src="https:// ## 📈 GitHub Contribution Activity  <p align="center">   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sakshijagtap205-cmyk&bg_color=0d1117&color=ffffff&line=ff4da6&point=bc13fe&area=true&hide_border=true" width="100%" /> </p>.vercel.app/graph?username=sakshijagtap205-cmyk&bg_color=170B18&color=D86A9B&line=D86A9B&point=F4C4D9&area=true&hide_border=true"
     width="100%"
     alt="GitHub Activity Graph"
   />
