@@ -153,17 +153,19 @@
 
 ## 🏆 GitHub Achievements
 
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=sakshijagtap205-cmyk&no-frame=true&no-bg=true&row=1&column=6&title=D86A9B&icon=D86A9B&text=F4C4D9&bg=170B18&border=D86A9B"
-    width="100%"
-    alt="GitHub Trophies"
-  />
-</p>
-
 <div align="center">
   <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
 </div>
+<p align="center">
+  <img src="https://img.shields.io/badge/PROFILE-ACHIEVER-D86A9B?style=for-the-badge&labelColor=170B18" />
+  <img src="https://img.shields.io/badge/OPEN_SOURCE-ENTHUSIAST-D86A9B?style=for-the-badge&labelColor=170B18" />
+  <img src="https://img.shields.io/badge/ALWAYS-LEARNING-F4C4D9?style=for-the-badge&labelColor=170B18" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILDING-PROJECTS-D86A9B?style=flat-square&labelColor=170B18" />
+  <img src="https://img.shields.io/badge/CODE-WITH%20PASSION-D86A9B?style=flat-square&labelColor=170B18" alt="Code with Passion" />
+</p>
 
 ## 🐍 Contribution Snake
 
