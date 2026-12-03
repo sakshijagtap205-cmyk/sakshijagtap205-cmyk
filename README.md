@@ -140,30 +140,31 @@
 
 <div align="center">
   <img
-    src="https:// ## 📈 GitHub Contribution Activity  <p align="center">   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sakshijagtap205-cmyk&bg_color=0d1117&color=ffffff&line=ff4da6&point=bc13fe&area=true&hide_border=true" width="100%" /> </p>.vercel.app/graph?username=sakshijagtap205-cmyk&bg_color=170B18&color=D86A9B&line=D86A9B&point=F4C4D9&area=true&hide_border=true"
-    width="100%"
-    alt="GitHub Activity Graph"
-  />
+    src="https:// ## 📈 GitHub Contribution Activity  <p align="center">   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sakshijagtap205-cmyk&bg_color=0d1117&color=ffffff&line=ff4da6&point=bc13fe&area=true&hide_border=true" width="100%" /
+    
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sakshijagtap205-cmyk&bg_color=170B18&color=D86A9B&line=D86A9B&point=F4C4D9&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 </div>
 
 <h2 align="center">
   <div align="center">
   <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
 </div>
-  ## 🏆 GitHub Achievements</h2>
+
+
+## 🏆 GitHub Achievements
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=sakshijagtap205-cmyk&theme=darkhub&no-frame=true&row=1&column=6"
+    src="https://github-profile-trophy.vercel.app/?username=sakshijagtap205-cmyk&no-frame=true&no-bg=true&row=1&column=6&title=D86A9B&icon=D86A9B&text=F4C4D9&bg=170B18&border=D86A9B"
     width="100%"
     alt="GitHub Trophies"
   />
 </p>
 
-
 <div align="center">
   <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
 </div>
+
 ## 🐍 Contribution Snake
 
 ![Snake animation](https://raw.githubusercontent.com/sakshijagtap205-cmyk/sakshijagtap205-cmyk/output/github-contribution-grid-snake-dark.svg)
