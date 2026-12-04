@@ -22,7 +22,6 @@
 </div>
 
 ---
-
 <div align="center">
   <img src="assets/neon-maroon-glow.gif" width="100%" height="8" alt="Neon Divider">
 </div>
